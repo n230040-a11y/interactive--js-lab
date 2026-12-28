@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Canteen Ordering System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Campus Canteen</h1>
+    <p>Fresh food • Easy ordering</p>
+  </header>
+
+  <main class="container">
+    <section class="menu-section">
+      <h2>Food Menu</h2>
+      <div id="menu" class="menu-grid"></div>
+    </section>
+
+    <section class="cart-section">
+      <h2>Your Cart</h2>
+      <div id="cart-items"><p class="empty">Your cart is empty.</p></div>
+      <div class="bill">
+        <p><span>Subtotal</span><strong id="subtotal">₹0.00</strong></p>
+        <p><span>GST (5%)</span><strong id="gst">₹0.00</strong></p>
+        <p class="grand-total"><span>Total Bill</span><strong id="total">₹0.00</strong></p>
+      </div>
+      <div class="actions">
+        <button id="clear-cart" class="secondary" type="button">Clear Cart</button>
+        <button id="place-order" type="button">Place Order</button>
+      </div>
+      <p id="order-message" class="order-message" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer>Campus Canteen Ordering System — WT Lab Task 03</footer>
+  <script src="script.js"></script>
+</body>
+</html>

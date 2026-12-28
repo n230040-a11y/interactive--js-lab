@@ -1,0 +1,76 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #202938;
+  background: #f3f6fb;
+}
+header {
+  text-align: center;
+  padding: 28px 16px;
+  color: white;
+  background: #173b65;
+}
+header h1 { margin: 0 0 8px; }
+header p { margin: 0; opacity: .9; }
+.container {
+  width: min(1100px, 92%);
+  margin: 28px auto;
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 22px;
+  align-items: start;
+}
+.menu-section, .cart-section {
+  background: white;
+  padding: 22px;
+  border-radius: 14px;
+  box-shadow: 0 5px 18px rgba(20, 40, 70, .08);
+}
+h2 { margin-top: 0; color: #173b65; }
+.menu-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+.food-card {
+  border: 1px solid #e1e7ef;
+  border-radius: 12px;
+  padding: 15px;
+}
+.food-emoji { font-size: 34px; }
+.food-card h3 { margin: 8px 0 5px; }
+.food-card p { margin: 0 0 12px; color: #536174; }
+.food-bottom { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+button {
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 13px;
+  background: #1769aa;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+}
+button:hover { filter: brightness(.93); }
+button.secondary { background: #e8edf4; color: #26364a; }
+.cart-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #edf0f4;
+}
+.cart-row small { color: #64748b; display: block; margin-top: 4px; }
+.quantity { display: flex; align-items: center; gap: 8px; }
+.quantity button { padding: 5px 9px; }
+.empty { color: #718096; }
+.bill { margin-top: 18px; border-top: 1px solid #e5eaf0; padding-top: 10px; }
+.bill p { display: flex; justify-content: space-between; margin: 10px 0; }
+.grand-total { font-size: 1.15rem; color: #173b65; }
+.actions { display: flex; gap: 10px; margin-top: 18px; }
+.actions button { flex: 1; }
+.order-message { color: #167044; font-weight: 600; min-height: 20px; }
+footer { text-align: center; padding: 18px; color: #64748b; }
+@media (max-width: 760px) {
+  .container { grid-template-columns: 1fr; }
+}
+@media (max-width: 420px) {
+  .menu-grid { grid-template-columns: 1fr; }
+}
